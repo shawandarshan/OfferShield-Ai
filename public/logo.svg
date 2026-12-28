@@ -1,26 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 44" fill="none">
   <defs>
     <linearGradient id="shield-fill" x1="6" y1="4" x2="34" y2="40" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0f2952"/>
-      <stop offset="0.55" stop-color="#081630"/>
-      <stop offset="1" stop-color="#050c1d"/>
+      <stop offset="0" stop-color="#221d15"/>
+      <stop offset="0.55" stop-color="#14110d"/>
+      <stop offset="1" stop-color="#090909"/>
     </linearGradient>
     <linearGradient id="shield-stroke" x1="4" y1="3" x2="36" y2="41" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#68ecff"/>
-      <stop offset="0.5" stop-color="#299eff"/>
-      <stop offset="1" stop-color="#6384ff"/>
+      <stop offset="0" stop-color="#f7e4c5"/>
+      <stop offset="0.5" stop-color="#e1c398"/>
+      <stop offset="1" stop-color="#b5925d"/>
     </linearGradient>
     <linearGradient id="shield-sheen" x1="7" y1="5" x2="24" y2="26" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#5ce4ff" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#299eff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#f7e4c5" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#d7b688" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="check-grad" x1="12" y1="15" x2="29" y2="28" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#5ce4ff"/>
+      <stop offset="0" stop-color="#faf7ee"/>
+      <stop offset="1" stop-color="#e1c398"/>
     </linearGradient>
   </defs>
-  <path d="M20 2.5L36.5 8.2V20.8C36.5 30.8 29.3 38.4 20 41.5C10.7 38.4 3.5 30.8 3.5 20.8V8.2L20 2.5Z" fill="url(#shield-fill)" stroke="url(#shield-stroke)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M20 2.5L36.5 8.2V20.8C36.5 30.8 29.3 38.4 20 41.5C10.7 38.4 3.5 30.8 3.5 20.8V8.2L20 2.5Z" fill="url(#shield-fill)" stroke="url(#shield-stroke)" stroke-width="2.3" stroke-linejoin="round"/>
   <path d="M20 5.4L6.3 10.1V20.6C6.3 25 8 28.9 10.9 32.1C11.4 21.5 16.5 13.8 29.2 10.6L20 5.4Z" fill="url(#shield-sheen)"/>
-  <path d="M13.2 22.1L17.9 26.8L27.4 16.6" stroke="url(#check-grad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="29.5" cy="14.5" r="1.8" fill="#68ecff"/>
+  <path d="M13.2 22.1L17.9 26.8L27.4 16.6" stroke="url(#check-grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
